@@ -1,42 +1,66 @@
-**AI Financial Market Data Analysis**
+**AI Financial Market Data Analysis – Detailed Report**
+🔍 Overview
 
-Overview
-This project analyzes a synthetic dataset containing daily financial market data for major AI companies: OpenAI, Google, and Meta. The analysis focuses on understanding R&D spending, AI revenue, stock impact, and their interrelationships over time.
+This project analyzes a synthetic financial market dataset containing daily records for three major AI-focused companies: OpenAI, Google, and Meta.
+The objective is to understand:
 
-Data Description
-The dataset includes the following columns:
+R&D spending patterns
 
-Date: Date of the record.
-Company: Name of the company (OpenAI, Google, Meta).
-R&D_Spending_USD_Mn: Research and Development spending in USD Millions.
-AI_Revenue_USD_Mn: AI-related revenue in USD Millions.
-AI_Revenue_Growth_%: Percentage growth of AI revenue.
-Event: Specific AI-related events (e.g., product launches, policy updates).
-Stock_Impact_%: Percentage impact on the company's stock price.
-Year: Extracted year from the 'Date' column.
-Analysis and Visualizations
+AI revenue trends
+
+AI revenue growth
+
+Stock price impact
+
+How these variables interact over time
+
+📁 Dataset Description
+
+The dataset contains the following columns:
+
+Date – Daily timestamp of the record
+
+Company – Company name (OpenAI, Google, Meta)
+
+R&D_Spending_USD_Mn – R&D expenditure (in USD Millions)
+
+AI_Revenue_USD_Mn – AI-related revenue (in USD Millions)
+
+AI_Revenue_Growth_% – Percentage AI revenue growth
+
+Event – AI-related events (launches, updates, policies)
+
+Stock_Impact_% – Stock price movement percentage
+
+Year – Extracted year from the Date column
+
+📈 Analysis & Visualizations (Descriptions Only)
 1. R&D Spending by Company
-This plot shows the total R&D spending (in USD Billions) for each company.
 
-R&D Spending by Company
+A comparison plot showing total R&D spending (converted to USD Billions) for OpenAI, Google, and Meta.
 
 2. AI Revenue by Company
-This plot displays the total AI revenue (in USD Billions) for each company.
 
-AI Revenue by Company
+A chart highlighting the total AI revenue for each company.
+Google leads significantly, followed by Meta and OpenAI.
 
 3. Combined R&D Spending and AI Revenue
-This visualization combines the R&D spending and AI revenue for all companies, allowing for a direct comparison.
 
-Combined R&D Spending and AI Revenue
+A dual visualization comparing:
+
+Total R&D expenditure
+
+Total AI revenue
+
+This shows the relationship between investment and returns.
 
 4. Date-wise Average Stock Impact
-This line plot illustrates the average stock impact across all companies over the years.
 
-Date-wise Average Stock Impact
+A line plot showing the average stock impact across all companies over multiple years.
 
-5. Stock Impact for Individual Companies
-These plots show the daily stock impact for OpenAI, Google, and Meta separately.
+5. Stock Impact (Individual Companies)
+
+Separate trend plots for:
 
 OpenAI Stock Impact
 
@@ -44,52 +68,111 @@ Google Stock Impact
 
 Meta Stock Impact
 
+These display how each company’s stock responds to events and performance.
+
 6. AI Revenue Growth Over Time
-This scatter plot shows the AI Revenue Growth percentage for all companies over the entire period.
 
-AI Revenue Growth Over Time
+A scatter plot showing AI_Revenue_Growth_% for all companies.
+This helps identify growth bursts, dips, and long-term patterns.
 
-7. AI Revenue Growth Year-by-Year (Individual Companies)
-These plots detail the AI revenue growth percentage year-by-year for each company.
+7. AI Revenue Growth (Year-by-Year, Individual Companies)
 
-OpenAI AI Revenue Growth
+Year-wise breakdowns for:
 
-Google AI Revenue Growth
+OpenAI
 
-Meta AI Revenue Growth
+Google
+
+Meta
+
+Each company’s growth trend is analyzed separately.
 
 8. Correlation Heatmap
-This heatmap visualizes the correlations between the numerical columns in the dataset.
 
-Correlation Heatmap
+Shows correlations between:
+
+R&D spending
+
+AI revenue
+
+Revenue growth
+
+Stock impact
+
+Other numeric columns
+
+Strong correlation noted between R&D spending and AI revenue.
 
 9. Yearly Expenditure vs. Revenue
-These plots show the total R&D spending and AI revenue year-by-year, both individually and combined.
 
-Yearly Expenditure
+Visual summaries for:
 
-Yearly Revenue
+Total yearly R&D spending
 
-Combined Yearly Expenditure and Revenue
+Total yearly AI revenue
 
-10. Pair Plot of Columns
-This pair plot shows the relationships between all numerical columns in the DataFrame.
+Combined overview
 
-Pair Plot
+This indicates whether revenue grows proportionally with expenditure.
+
+10. Pair Plot of All Numerical Columns
+
+A multi-variable analysis showing how each numeric metric relates to others.
+Useful for spotting hidden patterns.
 
 11. Event Impact Analysis
-This section identifies specific events that led to the maximum stock impact for each company and visualizes the yearly average stock impact.
 
-Yearly Average Stock Impact on Events
+Highlights:
+
+Events with maximum stock impact for each company
+
+Yearly average event-based impact trends
 
 12. GPT-4 Impact on Stock
-This plot specifically highlights the stock impact around the GPT-4 release event.
 
-GPT-4 Impact on Stock
+A focused plot analyzing how OpenAI’s GPT-4 launch affected stock performance.
+Shows a notable positive spike.
 
-Key Findings
-R&D Spending & AI Revenue: Google leads significantly in R&D spending and AI revenue, followed by Meta, and then OpenAI. This suggests a strong correlation between investment in R&D and revenue generation in the AI sector.
-Stock Impact: The average stock impact shows fluctuations over the years, with notable peaks. Specific events, such as the GPT-4 release by OpenAI, had a substantial positive impact on stock prices, demonstrating the market's sensitivity to major AI product announcements.
-AI Revenue Growth: All companies show a general upward trend in AI revenue growth over the years, indicating a growing AI market. OpenAI, despite lower overall revenue, exhibits periods of high growth, especially in later years.
-Correlations: A strong positive correlation exists between R&D spending and AI revenue, as expected. Stock impact shows weak correlations with most other variables, suggesting it's influenced by specific events rather than continuous trends in R&D or revenue growth.
-Expenditure vs. Revenue: Both R&D expenditure and AI revenue have consistently increased year-by-year, with revenue growth often outpacing expenditure, particularly in later years.
+📌 Key Findings
+1. R&D Spending & AI Revenue
+
+Google invests the most in R&D and generates the highest AI revenue.
+
+Meta follows next, then OpenAI.
+
+The data shows a strong positive relationship between R&D investment and AI revenue generation.
+
+2. Stock Impact Insights
+
+Stock impact fluctuates year-to-year across all companies.
+
+Major product launches (e.g., GPT-4) lead to sharp positive stock reactions.
+
+Stock movements appear event-driven, not solely dependent on R&D or revenue trends.
+
+3. AI Revenue Growth
+
+All companies show a growing AI market trend.
+
+OpenAI, despite lower revenue, exhibits higher percentage growth rates in later years.
+
+4. Correlation Observations
+
+R&D Spending ↔ AI Revenue → Strong positive correlation
+
+Stock Impact ↔ Other metrics → Weak correlation
+
+Indicates stock movement is driven more by events than continuous trends.
+
+5. Expenditure vs. Revenue Over Time
+
+Both R&D Spending and AI Revenue rise steadily every year.
+
+Revenue growth frequently outpaces expenditure, especially in later years.
+
+This signals increasing return on investment (ROI) in the AI sector.
+
+📘 Summary
+
+This analysis presents a clear relationship between investment, innovation, and market response in the AI industry.
+Companies that invest heavily in R&D tend to generate more AI revenue, but stock prices are largely influenced by specific high-impact events, not just financial performance.
